@@ -15,12 +15,12 @@ Plusieurs architectures de Deep Learning ont été implémentées pour comparer 
 
 Le projet inclut :
 
-✔️ Prétraitement complet des données
-✔️ Visualisation des images
-✔️ Construction et entraînement de différents modèles
-✔️ Comparaison des performances
-✔️ Visualisation des courbes d'apprentissage
-✔️ Analyse des prédictions
+- ✔️ Prétraitement complet des données
+- ✔️ Visualisation des images
+- ✔️ Construction et entraînement de différents modèles
+- ✔️ Comparaison des performances
+- ✔️ Visualisation des courbes d'apprentissage
+- ✔️ Analyse des prédictions
 
 
 ## 📂 Dataset
@@ -216,5 +216,3 @@ Deep Learning — Classification d’images (Fashion MNIST)
 ## 📄 Licence
 MIT License
 Copyright (c) 2025 Alex Alkhatib
-Je peux te le générer directement.
-
